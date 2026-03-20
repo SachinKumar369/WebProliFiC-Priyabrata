@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="WebProLific Suite" thread-count="1" parallel="classes">
+<suite name="WebProLific Suite" thread-count="2" parallel="tests">
     <listeners>
         <listener class-name="listeners.TestListener"/>
         <listener class-name="listeners.AnnotationTransformer"/>
@@ -50,7 +50,7 @@
 
         </classes>
     </test>
-    <test name="Error Test" enabled="true">
+    <test name="Error Test" enabled="false">
         <classes>
             <class name="POTest.WithRQ_withoutApproval.withrq.CommentTest"/>
 
@@ -88,6 +88,23 @@
             <class name="POTest.WithRQ_withoutApproval.withrq.POLevelChargesTest"/>
             <class name="POTest.WithRQ_withoutApproval.withrq.ScheduleItemTest"/>
             <class name="POTest.WithRQ_withoutApproval.withrq.SchedulePOTest"/>
+        </classes>
+    </test>
+    <test name="Po without RQ" enabled="true">
+        <classes>
+            <!-- <class name="POTest.WithoutRQ.CPTest"/> -->  <!-- PO without RQ -->
+            <!--  <class name="POTest.WithoutRQ.RPTest"/> --> <!-- PO without RQ Comment Test -->
+            <!--<class name="POTest.WithRQ_withoutApproval.WithoutRQ.RP_Test"></class>-->
+            
+            <!-- <class name="POTest.RejectPO.RejectTest"></class>
+            <class name="POTest.DeliveryOrder.DeliveryOrder"></class>
+            <class name="POTest.FreeOfCost.FreeOfCostTest"></class>
+            <class name="POTest.WithRQ_withoutApproval.withrq.ItemLevelChargesTest"></class>-->
+
+            <class name="POTest.WithRQ_withoutApproval.withrq.POLevelChargesTest"/>
+
+
+
         </classes>
     </test>
 

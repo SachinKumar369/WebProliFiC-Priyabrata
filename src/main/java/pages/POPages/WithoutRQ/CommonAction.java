@@ -1300,10 +1300,20 @@ public class CommonAction {
                         .perform();
 
 
+                BaseTest.getDriver().switchTo().defaultContent();
+                BaseTest.getDriver().switchTo().frame("iframeGridDialog");
+
+                WebElement OKBtn1 = wait.until(ExpectedConditions.elementToBeClickable(By.id("btnOK")));
+                OKBtn1.click();
+
+
+                //Utilities.Click(OKBtn);
+
 
                 BaseTest.getDriver().switchTo().defaultContent();
                 BaseTest.getDriver().switchTo().frame("iframeGridDialog");
                 BaseTest.getDriver().switchTo().frame("iframeGridDialog");
+                Utilities.Click(OKBtn);
 
 
                 if (ProductConfirmation.isDisplayed() && ProductConfirmation.getText().contains("Details Created/Updated")) {

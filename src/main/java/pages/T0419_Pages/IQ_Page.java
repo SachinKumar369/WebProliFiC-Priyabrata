@@ -1507,7 +1507,7 @@ public class IQ_Page {
             Utilities.Click(BaseTest.getDriver(), EnterItemDetail);
 
             Set<String> usedTexts = new HashSet<>();
-            int totalItemsToAdd = 100;  // ⚡ Configurable - change as needed
+            int totalItemsToAdd = 10;  // ⚡ Configurable - change as needed
             int itemsAdded = 0;
 
             while (itemsAdded < totalItemsToAdd) {

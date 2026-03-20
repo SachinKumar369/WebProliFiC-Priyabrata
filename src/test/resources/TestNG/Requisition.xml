@@ -17,20 +17,27 @@
     <parameter name="implicitwaitduration" value="10"/>
     <parameter name="timeunit" value="seconds"/>
 
-    <parameter name="url" value="https://qc2web.prologicfirst.in/WISH/Common/frmLogin.aspx"/>
+    <parameter name="url" value="https://trng.prologicfirst.in/WISH/Common/frmLogin.aspx"/>
 
     <test name="Requisition" enabled="true">
         <classes>
-            <class name="tests.Prologic.IQ_Test"/>
+            <class name="RQ.TemplateCreateTest.TempCreate_Test"/>
+
 
         </classes>
     </test>
 
     <test name="Regression" enabled="false">
         <classes>
-            <class name="tempReqTest.TempCreate_Test"/>
+            <class name="tempReqTest.TempCreate_Test"/>  <!-- RQ Template Creation Test -->
             <class name="tempReqTest.ReqTemp_Test"/>   <!-- error in the programm -->
             <class name="tests.Prologic.IQ_Test"/>
+
+
+            <class name="RQ.WithTemplate.ReqTemp_Test"/>  <!-- Requisition with Template Test -->
+            <class name="RQ.WithoutTemplate.IQ_Test"/>  <!-- Requisition without Template Test -->
+            
+
 
 
 

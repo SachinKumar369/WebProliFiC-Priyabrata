@@ -52,19 +52,19 @@ public class ReqTemp_Page {
     private WebElement Filter;
     @FindBy(id = "btnOK")
     private WebElement FirstColumn;
-   
+
     @FindBy(id="cphBody_txtTemplate")
     private WebElement Template;
     @FindBy(xpath = "//input[@id=\"cphDialogHeader_btnSaveNew\"]")
     private WebElement NewBtn;
-    
-    
-    
-    
-    
-    
-    
-    
+
+
+
+
+
+
+
+
 //    @FindBy(id = "cphBody_imgFromDeptStore")
 //    private WebElement FromDepartment;
 //    @FindBy(xpath = "//td[@class=\"ControlItemStyle\"][2]")
@@ -110,6 +110,10 @@ public class ReqTemp_Page {
         String xpath3 = "//input[@id=\'qty_req_7_" + itemId + "']";
         return BaseTest.getDriver().findElement(By.xpath(xpath3));
     }
+    @FindBy(id = "cphBody_imgTemplate")
+    private WebElement TemplateBtn;
+
+
 
     public static String RequisitionNumber;
 
@@ -211,17 +215,20 @@ public class ReqTemp_Page {
             //To select Template 
             BaseTest.getDriver().switchTo().defaultContent();
             BaseTest.getDriver().switchTo().frame("MultiPageiframeDlg");
-            Utilities.SendKeys(BaseTest.getDriver(), Template, "Non Veg Dh");
-            
+
+           // Utilities.Click(BaseTest.getDriver(), TemplateBtn);
+
+            Utilities.SendKeys(BaseTest.getDriver(), Template, "veg");
+
             //Add quantitiy to the items
-            
+
             Random random = new Random();
            // Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), Filter);
-            
-            
-            
-            
-            
+
+
+
+
+
 
             //Item Add
             BaseTest.getDriver().switchTo().defaultContent();

@@ -78,7 +78,7 @@
 
 <test name="Regression" enabled="true">
 <classes>
-    <class name="accountpayables.advanceControl.AMGLAT_Y"/>
+    <class name="accountpayables.PJV.TaxDeductionTest"/>
 </classes>
 </test>
 

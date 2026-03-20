@@ -927,6 +927,7 @@ public class ARPage extends Utilities {
             BaseTest.getDriver().switchTo().frame("iframeDtl");
             SendKeys(particular(0), "Particulars");
 
+
             Click(forexAmount);
             forexAmount.sendKeys(Keys.CONTROL + "A", Keys.DELETE);
             SendKeys(forexAmount, "200");

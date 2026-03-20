@@ -46,7 +46,7 @@
 
     <test name="testing" enabled="true">
         <classes>
-            <class name="SRVTest.WithPO.VRTest"/>
+            <class name="SRVTest.WithoutPO.VRTest"/>
         </classes>
     </test>
 
