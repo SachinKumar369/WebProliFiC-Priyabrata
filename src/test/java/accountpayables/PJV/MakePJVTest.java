@@ -59,6 +59,7 @@ public class MakePJVTest extends BaseTest {
                 case "dev":
                 case "test":
                 case "prod":
+
                     credentials = ExcelHandler.getCredentialsForEnvironment(environment);
                     if (credentials != null && credentials.length >= 3) {
                         ChainID = credentials[0];
@@ -79,7 +80,9 @@ public class MakePJVTest extends BaseTest {
             // Test steps
             launchSite.get().LaunchPortal(url);
             loginPage.get().LogInToPortal(ChainID, PropertyID, Username);
-            switchproperty.get().SwitchProperty();
+            switchproperty.get().SwitchTEPD();
+            //switchproperty.get().SwitchProperty();
+
             makePJV.get().accounting();
             makePJV.get().addPJVEntry();
         } catch (Exception e) {

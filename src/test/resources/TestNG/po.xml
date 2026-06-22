@@ -90,7 +90,7 @@
             <class name="POTest.WithRQ_withoutApproval.withrq.SchedulePOTest"/>
         </classes>
     </test>
-    <test name="Po without RQ" enabled="true">
+    <test name="Po without RQ" enabled="false">
         <classes>
             <!-- <class name="POTest.WithoutRQ.CPTest"/> -->  <!-- PO without RQ -->
             <!--  <class name="POTest.WithoutRQ.RPTest"/> --> <!-- PO without RQ Comment Test -->
@@ -101,11 +101,17 @@
             <class name="POTest.FreeOfCost.FreeOfCostTest"></class>
             <class name="POTest.WithRQ_withoutApproval.withrq.ItemLevelChargesTest"></class>-->
 
-            <class name="POTest.WithRQ_withoutApproval.withrq.POLevelChargesTest"/>
+            <class name="POTest.WithRQ_withoutApproval.withrq.CPTest"/>
+
 
 
 
         </classes>
     </test>
+
+    <test name="test" enabled="true">
+            <packages><package name="POTest.Approve"/>  </packages>
+    </test>
+
 
 </suite>

@@ -193,7 +193,7 @@ public class SettlePage extends Utilities {
 
             // Check the checkbox
             Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), applyCheckbox1);
-            if (!applyCheckbox.isSelected()) {
+            if (!applyCheckbox1.isSelected()) {
                 Utilities.Click(BaseTest.getDriver(), applyCheckbox1);
             }
 

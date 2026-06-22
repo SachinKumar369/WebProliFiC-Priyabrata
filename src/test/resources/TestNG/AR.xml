@@ -20,11 +20,11 @@
 
 
     <test name="AR Test" enabled="true">
-        <classes>
-            <class name="AccountsReceivables.ARAccount.CreateARAccount"/>
+        <packages>
+                <package name="AccountsReceivables.TransactionEntry.InvoicePosting"/>
 
-        </classes>
+        </packages>
     </test>
 
-
+`
 </suite>

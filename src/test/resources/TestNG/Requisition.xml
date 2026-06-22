@@ -21,8 +21,7 @@
 
     <test name="Requisition" enabled="true">
         <classes>
-            <class name="RQ.TemplateCreateTest.TempCreate_Test"/>
-
+            <class name="RQ.WithoutTemplate.IQ_Test"/>  <!-- Requisition without Template Test -->
 
         </classes>
     </test>
@@ -32,12 +31,15 @@
             <class name="tempReqTest.TempCreate_Test"/>  <!-- RQ Template Creation Test -->
             <class name="tempReqTest.ReqTemp_Test"/>   <!-- error in the programm -->
             <class name="tests.Prologic.IQ_Test"/>
+            
 
+            <class name="RQ.TemplateCreateTest.TempCreate_Test"/>  <!-- RQ Template Creation Test -->
 
             <class name="RQ.WithTemplate.ReqTemp_Test"/>  <!-- Requisition with Template Test -->
             <class name="RQ.WithoutTemplate.IQ_Test"/>  <!-- Requisition without Template Test -->
-            
 
+
+            <class name="RQ.WithTemplate.ReqExcelDownloadUpload"></class>
 
 
 

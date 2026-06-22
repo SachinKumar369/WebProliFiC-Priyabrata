@@ -51,7 +51,7 @@ public class CPTest extends BaseTest {
         try {
             InventoryControlThread.get().SwitchProperty();
             InventoryControlThread.get().InventoryControl();
-            ExtentTestManager.createAssertTestStepWithScreenshot("PO Creation", Status.PASS, "PO Creation Pass", true);
+            //ExtentTestManager.createAssertTestStepWithScreenshot("PO Creation", Status.PASS, "PO Creation Pass", true);
         } catch (Exception e) {
             ExtentTestManager.createAssertTestStepWithScreenshot("PO Creation", Status.FAIL, "Exception found in Login", true, e);
         }

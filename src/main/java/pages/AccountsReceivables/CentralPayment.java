@@ -191,11 +191,11 @@ public class CentralPayment {
 
             Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), txtChequeClearDate);
             Utilities.Click(BaseTest.getDriver(), txtChequeClearDate);
-            Utilities.SendKeys(BaseTest.getDriver(), txtChequeClearDate, "05/11/2025");
+            Utilities.SendKeys(BaseTest.getDriver(), txtChequeClearDate, "12/05/2026");
 
             Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), txtChequeDate);
             Utilities.Click(BaseTest.getDriver(), txtChequeDate);
-            Utilities.SendKeys(BaseTest.getDriver(), txtChequeDate, "05/11/2025");
+            Utilities.SendKeys(BaseTest.getDriver(), txtChequeDate, "12/05/2026");
 
             // Bank ID
             Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), txtBankId);

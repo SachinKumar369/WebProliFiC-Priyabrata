@@ -49,13 +49,15 @@ public class CreditDebitNotes extends Utilities {
     @FindBy(id = "cphDialogHeader_btnSaveClose")
     private WebElement saveAndCloseButton;
     // ======== Grid dialog frame (iframe[name='iframeGridDialog'] / #iframeGridDialog) ========
-    @FindBy(xpath = "//*[self::td or self::div][normalize-space()='3 W EVENTS']")
-    private WebElement cell3WEvents;
+//    @FindBy(xpath = "//*[self::td or self::div][normalize-space()='3 W EVENTS']")
+//    private WebElement cell3WEvents;
+    @FindBy(id = "td_0_0")
+    private  WebElement cell3WEvents;
     //    @FindBy(xpath = "//*[self::td or self::div][normalize-space()='25-26/3W/012']")
 //    private WebElement cellSupplierBill_2526_3W_012;
     @FindBy(id = "td_0_3")
     private WebElement cellSupplierBill_2526_3W_012;
-    @FindBy(xpath = "//*[self::td or self::div][normalize-space()='SHARE CAPITAL']")
+    @FindBy(id = "td_0_1")
     private WebElement cellShareCapital;
     @FindBy(xpath = "//*[self::td or self::div][normalize-space()='TDS on Contractor 2%']")
     private WebElement cellTdsOnContractor2;

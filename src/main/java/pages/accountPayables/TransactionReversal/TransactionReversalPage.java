@@ -31,6 +31,8 @@ public class TransactionReversalPage extends Utilities {
     @FindBy(xpath = "//button[normalize-space()='OK']")
     private WebElement btnOkDialog;
     @FindBy(xpath = "//td[normalize-space()='3 W EVENTS']")
+    private WebElement cell3WEvents1;
+    @FindBy(id = "td_0_0")
     private WebElement cell3WEvents;
     @FindBy(id = "cphBody_cphChildBody_btnSearch")
     private WebElement btnSearch;

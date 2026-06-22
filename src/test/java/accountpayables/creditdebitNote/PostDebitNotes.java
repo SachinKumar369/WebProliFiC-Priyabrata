@@ -45,7 +45,8 @@ public class PostDebitNotes extends BaseTest {
         ExtentTestManager.startTest(this.getClass().getSimpleName() + " :: " + m.getName(), " Portal Login");
         try {
             LoginThread.get().login0419(m);
-            po.get().Switch0419();
+            po.get().SwitchTEPD();
+            //po.get().Switch0419();
 
 
         } catch (Exception e) {

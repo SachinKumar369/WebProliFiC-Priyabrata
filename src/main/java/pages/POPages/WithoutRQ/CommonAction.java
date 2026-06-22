@@ -152,12 +152,12 @@ public class CommonAction {
     }
 
     public WebElement getrequestQuantityelement(int itemId) {
-        String xpath3 = "//input[@id='qty_ordered_5_" + itemId + "']";
+        String xpath3 = "//input[@id='qty_ordered_7_" + itemId + "']";  //input[@id='qty_ordered_5_
         return BaseTest.getDriver().findElement(By.xpath(xpath3));
     }
 
     public WebElement getItemRate(int itemId) {
-        String xpath3 = "//input[@id='item_rate_9_" + itemId + "']";
+        String xpath3 = "//input[@id='item_rate_11_" + itemId + "']";
         return BaseTest.getDriver().findElement(By.xpath(xpath3));
     }
 

@@ -21,7 +21,7 @@
 
     <test name="Regression" enabled="true">
         <classes>
-            <class name="SWOTest.SWOMultiCurrency"/>
+            <class name="SWOTest.SWO"/>
         </classes>
     </test>
 

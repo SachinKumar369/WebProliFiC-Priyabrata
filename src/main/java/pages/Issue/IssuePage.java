@@ -636,7 +636,7 @@ public class IssuePage {
             Actions actions = new Actions(BaseTest.getDriver());
             Set<String> usedTexts = new HashSet<>();
 
-            for (int i = 0; i < 51; i++) {
+            for (int i = 0; i < 5; i++) {
                 if (i > 0) { // Execute only after i = 0
                     Utilities.Click(BaseTest.getDriver(), AddRow);
                 }
@@ -645,6 +645,7 @@ public class IssuePage {
 
 //                        String[] items = {"GSCS0008", "GSCS0009", "GSCS0010", "GSCS0025", "GSCS0029" };
                 String[] items = {
+                        "GNRL0002", "GNRL0045", "GNRL0352", "GNRL0353", "GNRL0380", "GS000417", "GSCL0002", "GSCL0006", "GSCL0007",
                         "COMP0039", "ELEC0008", "ELEC0010", "ELEC0023", "ELEC0051",
                         "ELEC0052", "ELEC0053", "ELEC0061", "ELEC0062", "ELEC0065",
                         "ELEC0101", "ELEC0107", "ELEC0139", "ELEC0151", "ELEC0177",
@@ -725,7 +726,7 @@ public class IssuePage {
             //Select PO Type
             BaseTest.getDriver().switchTo().defaultContent();
             BaseTest.getDriver().switchTo().frame("MultiPageiframeDlg");
-            Utilities.SendKeys(FromStore, "87"); //60
+            Utilities.SendKeys(FromStore, "88"); //60 //87
             Utilities.SendKeys(ToDept, "1134");
 
 

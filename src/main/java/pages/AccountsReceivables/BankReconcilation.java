@@ -103,7 +103,7 @@ public class BankReconcilation extends Utilities {
     private WebElement reconcileBank;
     @FindBy(id = "cphBody_imgBankId")
     private WebElement bankIdimg;
-    @FindBy(id = "td_5_0")
+    @FindBy(id = "td_0_0")
     private WebElement bankID;
     @FindBy(id = "cphFooter_tdDatetime")
     private WebElement date;

@@ -22,11 +22,11 @@
     <test name="Vendor Setup" enabled="true">
         <classes>
 
-            <!--  <class name="VendorSetup.WithoutApproval.VendorCreation"/> - -->
+              <class name="VendorSetup.WithoutApproval.VendorCreation"/>
 
 
 
-              <class name="VendorSetup.WithoutApproval.ExcelDownloadTest"/>
+            <!--      <class name="VendorSetup.WithoutApproval.ExcelDownloadTest"/>  - -->
 
 
 

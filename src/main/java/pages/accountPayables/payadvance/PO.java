@@ -613,6 +613,40 @@ public class PO extends Utilities {
 
     }
 
+    public void SwitchTEPD() {
+        try {
+            String Updload_Path = System.getProperty("user.dir") + File.separator + "src" + File.separator + "test" + File.separator + "resources" + File.separator + "TestData" + File.separator + "TestData.xlsx";
+            ExcelHandler.loadExcelFile(Updload_Path, 1);
+            List<String> Resources = ExcelHandler.getAllColumnData("Resources");
+            String resource = Resources.get(10);
+
+            //C0345 - Citrus Classic Bhopal(Madhya Pradesh) Resource select
+            try {
+                WebDriverWait wait = new WebDriverWait(BaseTest.getDriver(), Duration.ofSeconds(5));
+                wait.until(ExpectedConditions.alertIsPresent()).accept();
+                wait.until(ExpectedConditions.alertIsPresent()).dismiss();
+            } catch (TimeoutException e) {
+
+            }
+            BaseTest.getDriver().manage().window().maximize();
+            BaseTest.getDriver().switchTo().defaultContent();
+
+            BaseTest.getDriver().switchTo().frame("MultiPageiframeBrw");
+            Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), SwitchTo);
+            Utilities.selectBy(BaseTest.getDriver(), "visibletext", SwitchTo, resource);
+            try {
+                WebDriverWait wait = new WebDriverWait(BaseTest.getDriver(), Duration.ofSeconds(5));
+                wait.until(ExpectedConditions.alertIsPresent()).accept();
+                wait.until(ExpectedConditions.alertIsPresent()).dismiss();
+            } catch (TimeoutException e) {
+
+            }
+        } catch (Exception e) {
+            ExtentTestManager.createAssertTestStepWithScreenshot("Switch Property", Status.FAIL, "Exception found in Method - Switch Property", true, e);
+        }
+
+    }
+
     public void EnterItems() {
 
         try {

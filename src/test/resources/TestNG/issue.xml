@@ -23,7 +23,18 @@
 
     <test name="Package" enabled="true">
         <classes>
-           <class name="IssueTest.WithoutRQ.CreateNewIssue"/>
+            <class name="CorrectStockPositionTest.CorrectStockTest"></class>
+
+
+
+        </classes>
+    </test>
+
+    <test name="Package1" enabled="false">
+        <classes>
+            <class name="IssueTest.WithoutRQ.CreateNewIssue"/>
+            <class name="CorrectStockPositionTest.CorrectStockTest"></class>
+            <class name="IssueTest.WithoutRQ.IRTest"/>
 
 
         </classes>

@@ -297,7 +297,7 @@ public class MakePJVPage {
             toDlg();
             Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), supplierField);
             Utilities.Click(BaseTest.getDriver(), supplierField);
-            Utilities.SendKeys(supplierField, "PROW003");
+            Utilities.SendKeys(supplierField, "3CMH0761");  //3CMH0761  //PROW003
             //Utilities.SendKeys(BaseTest.getDriver(), supplierField, "%%");
             supplierField.sendKeys(Keys.TAB);
 

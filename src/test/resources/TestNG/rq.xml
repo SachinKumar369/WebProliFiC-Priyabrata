@@ -18,20 +18,12 @@
     <parameter name="url" value="https://qc2web.prologicfirst.in/WISH/Common/frmLogin.aspx"/>
 
 
-
-
-
-
-
-
-
     <test name="RQ Regression" enabled="true">
         <classes>
-           <class name="RQ.WithoutTemplate.IQ_Test"></class>
+            <class name="RQ.WithoutTemplate.IQ_Test"></class>
 
         </classes>
     </test>
-
 
 
 </suite>

@@ -78,7 +78,9 @@
 
 <test name="Regression" enabled="true">
 <classes>
-    <class name="accountpayables.PJV.TaxDeductionTest"/>
+
+    <class name="accountpayables.PJV.MakePJVTest"/>
+
 </classes>
 </test>
 

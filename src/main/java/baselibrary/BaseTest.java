@@ -147,7 +147,7 @@ public class BaseTest {
                 WebDriverManager.chromedriver()
                         .clearDriverCache()
                         .clearResolutionCache()
-                        .driverVersion("146.0.7680.80")  //141.0.7390.65    139.0.7258.155
+                        .driverVersion("148.0.7778.179")  //141.0.7390.65    139.0.7258.155
                         .setup();
 
                 ChromeOptions chromeOptions = new ChromeOptions();

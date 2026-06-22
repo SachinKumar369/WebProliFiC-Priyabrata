@@ -234,7 +234,7 @@ public class SwitchProperty {
             String Updload_Path = System.getProperty("user.dir") + File.separator + "src" + File.separator + "test" + File.separator + "resources" + File.separator + "TestData" + File.separator + "TestData.xlsx";
             ExcelHandler.loadExcelFile(Updload_Path, 1);
             List<String> Resources = ExcelHandler.getAllColumnData("Resources");
-            String resource = Resources.get(10);
+            String resource = Resources.get(2); //10
 
             //T0410 Resource select
             BaseTest.getDriver().manage().window().maximize();
@@ -243,7 +243,8 @@ public class SwitchProperty {
             BaseTest.getDriver().switchTo().frame("MultiPageiframeBrw");
             Utilities.WaitTillElementDisplayed(BaseTest.getDriver(), SwitchTo);
             // Select the item by visible text
-            Utilities.selectBy(BaseTest.getDriver(), "value", SwitchTo, resource);
+            //Utilities.selectBy(BaseTest.getDriver(), "value", SwitchTo, resource);
+            Utilities.selectBy(BaseTest.getDriver(), "visibletext", SwitchTo, resource);
             try {
                 // Wait briefly for the alert and accept it if it appears
                 WebDriverWait wait = new WebDriverWait(BaseTest.getDriver(), Duration.ofSeconds(5));

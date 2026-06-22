@@ -21,7 +21,7 @@
 
     <test name="GL Test" enabled="true">
         <classes>
-            <class name="GL.JV.CreateJV"/>
+            <class name="GL.AccountCode.CreateAccountCode"/>
         </classes>
     </test>
 
